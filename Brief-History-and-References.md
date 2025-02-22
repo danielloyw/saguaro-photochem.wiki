@@ -2,7 +2,7 @@ _Saguaro_ started out as a series of neutral and ion models focused on minor spe
 
 _Saguaro-Mars_ was adapted from the original Titan implementation. With a revised set of reactions, atmospheric parameters and initial atmospheric composition, _Saguaro-Mars_ has been used to study C photochemistry and escape [12-14], H photochemistry and escape [15], and O2 variability [16] at Mars. 
 
-# References
+## References
 
 [1] Vuitton V., et al. (2006). _The nitrogen chemistry of Titan’s upper atmosphere revealed_. The Astrophysical Journal. https://doi.org/10.1086/507467
 
